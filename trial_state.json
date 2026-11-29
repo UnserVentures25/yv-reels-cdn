@@ -616,5 +616,11 @@
     "attempted_at": "2026-11-28T14:21:38.876102+00:00",
     "status": "failed",
     "grund": "meta_ausfall_2207085"
+  },
+  "failed_154_1795962348": {
+    "reel_nr": "154",
+    "attempted_at": "2026-11-29T14:25:48.273742+00:00",
+    "status": "failed",
+    "grund": "meta_ausfall_2207085"
   }
 }
